@@ -3,7 +3,8 @@ sleep:
   time: 20261125050000
   weight: 55.3
 wake:
-  time: 20261125131800weight: 54.8
+  time: 20261125131800
+  weight: 54.8
   SpO2: 95
   PRbpm: 67
   log: |

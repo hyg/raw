@@ -172,9 +172,9 @@ water:
     name: 可可奶
     amount: 82.0
     unit: ml
-  - time: 20261125012300
+  - time: 20261129031600
     name: 开水
-    amount: 50
+    amount: 180
     unit: ml
 wplan:
   - time: 20261128210500

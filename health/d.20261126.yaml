@@ -16,7 +16,7 @@ exercise:
     amount: 1
     unit: turn
   - type: 坐姿转体扭腰(Core Twist) 
-   amount: 20
+    amount: 20
     unit: turn
   - type: 超人敬礼*5 + (鸟狗式(birddog)+抬腿划圈)*10 + 俯卧撑(push-ups)*5
     amount: 2 
