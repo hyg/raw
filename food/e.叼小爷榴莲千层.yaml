@@ -1,0 +1,25 @@
+name: 叼小爷榴莲千层
+amount: 100
+unit: g
+element:
+  热量:
+    amount: 782
+    unit: kj
+    nrv: 9
+  蛋白质:
+    amount: 3.0
+    unit: g
+    nrv: 5
+  脂肪:
+    amount: 8.5
+    unit: g
+    nrv: 14
+  碳水化合物:
+    amount: 24.5
+    unit: g
+    nrv: 8
+  钠:
+    amount: 87
+    unit: mg
+    nrv: 4
+comment: |
