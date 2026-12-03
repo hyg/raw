@@ -1,0 +1,32 @@
+name: 蛋黄果
+amount: 100
+unit: g
+element:
+  热量:
+    amount: 538.7
+    unit: kj
+    nrv: 6.78
+  脂肪:
+    amount: 1.04
+    unit: g
+    nrv: 1.97
+  蛋白质:
+    amount: 0.71
+    unit: g
+    nrv: 0.85
+  碳水化合物:
+    amount: 24.4
+    unit: g
+    nrv: 8.93
+  膳食纤维:
+    amount: 3
+    unit: g
+    nrv: 8.57
+  VC(抗坏血酸):
+    amount: 30
+    unit: mg
+    nrv: 30
+  钾:
+    amount: 250
+    unit: mg
+    nrv: 12.5

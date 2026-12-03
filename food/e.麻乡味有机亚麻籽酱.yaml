@@ -1,0 +1,46 @@
+name: 麻乡味有机亚麻籽酱
+amount: 100
+unit: g
+element:
+  热量:
+    amount: 2798
+    unit: kj
+    nrv: 33
+  蛋白质:
+    amount: 24.9
+    unit: g
+    nrv: 42
+  脂肪:
+    amount: 61.6
+    unit: g
+    nrv: 103
+  碳水化合物:
+    amount: 1.4
+    unit: g
+    nrv: 0
+  膳食纤维:
+    amount: 9.0
+    unit: g
+    nrv: 36
+  钠:
+    amount: 21
+    unit: mg
+    nrv: 1
+  VE(生育酚):
+    amount: 3.65
+    unit: "mg"
+    nrv: 26
+comment:
+  饱和脂肪:
+    amount: 6.5
+    unit: g
+    nrv: 33
+  omega-3多不饱和脂肪酸:
+    amount: 32100
+    unit: "mg"
+  alpha-亚麻酸:
+    amount: 32100
+    unit: "mg"
+  糖:
+    amount: 1.4
+    unit: g
