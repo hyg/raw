@@ -1,216 +1,215 @@
-date: 20261208
+date: 20261209
 food:
-  - time: 20261208161900
-    name: 山楂
-    amount: 90
+  - time: 20261209135800
+    name: 蛋黄果
+    amount: 100
     unit: g
 
-  - time: 20261208161900
-    name: 龙都集市雪疆月牙面
-    amount: 80.0
-    unit: g
-  - time: 20261208161900
+  - time: 20261209140700
+    name: 馒头2611b
+    amount: 1
+    unit: 个
+  - time: 20261209140700
     name: 慢烤牛腿肉2612a
-    amount: 80
+    amount: 75.0
     unit: g
-  - time: 20261208161900
+  - time: 20261209140700
     name: 西兰苔
-    amount: 80
+    amount: 160
     unit: g
-  - time: 20261208161900
-    name: 蓬盐弱碱低钠盐
-    amount: 2.0
+  - time: 20261209140700
+    name: 南瓜
+    amount: 75
     unit: g
+    log: 白浪源1号
 
-  - time: 20261208154400
-    name: 夏威夷果
-    amount: 10
+  - time: 20261209142700
+    name: 叼小爷榴莲千层
+    amount: 70
     unit: g
-  - time: 20261208154400
-    name: 盼月枣肉核桃老月饼2609
-    amount: 45
-    unit: g
-  - time: 20261208154500
+  - time: 20261209142700
     name: 麦胚芽
     amount: 15.0
     unit: g
-  - time: 20261208154500
+  - time: 20261209142700
     name: 亚麻籽粉
     amount: 10.0
     unit: g
-  - time: 20261208154500
+  - time: 20261209142700
     name: 新边界云桑2号桑葚干
     amount: 15.0
     unit: g
 
-  - time: 20261208155600
+  - time: 20261209143500
     name: 河套草原纯奶粉
     amount: 20.0
     unit: g
-  - time: 20261208155600
+  - time: 20261209143500
     name: TOMFEE埃塞俄比亚圣塔维尼咖啡豆
     amount: 10.0
     unit: g
     log:
       - 实际是锦庆云南阿拉比卡中焙咖啡豆
       - day1:
-        - 18克咖啡粉
-        - 100°C热水，30克水焖蒸
-        - 加到185g水
+        - 18.0g咖啡粉
+        - 100°C+32.0g焖蒸，共172.0g水
       - day2:
-        - 4.0克咖啡粉+day1咖啡渣
-        - 加热水到200克密封
-        - 降温后冷藏1天
+        - 2.0g咖啡粉+32.0g热水焖蒸
+        - +昨天咖啡渣+热水，共204.0g
 
-  - time: 20261129220000
+  - time: 2026120193100
     name: 番茄酱
-    amount: 25.0
+    amount: 25
     unit: g
-  - time: 20261129220000
-    name: 棘密沙棘原浆
-    amount: 25.0
+  - time: 2026120193100
+    name: 醋柳山沙棘原浆
+    amount: 25
     unit: g
-  - time: 20261129220000
+  - time: 2026120193100
     name: 菊粉
-    amount: 15.0
+    amount: 14.0
     unit: g
 
-  - time: 20261129220100
-    name: 蛋黄果
-    amount: 105
+  - time: 20261209193200
+    name: 释迦果
+    amount: 150
     unit: g
 
-  - time: 20261129221000
-    name: 土豆
-    amount: 250
+  - time: 20261209194000
+    name: 光明谷锦崇明大米
+    amount: 80.0
     unit: g
-  - time: 20261129221000
-    name: 三文鱼
-    amount: 70
+  - time: 20261209194000
+    name: 紫米
+    amount: 20.0
     unit: g
-  - time: 20261129221000
-    name: 木耳
-    amount: 10
+  - time: 20261209194000
+    name: 虾有虾途刀鱼花卷
+    amount: 50
     unit: g
-  - time: 20261129221000
-    name: 芹菜
-    amount: 220
+  - time: 20261209194000
+    name: 维扬破碎油方
+    amount: 40
     unit: g
-  - time: 20261129221000
+  - time: 20261209194000
+    name: 小白菜
+    amount: 160
+    unit: g
+  - time: 20261209194000
     name: 蓬盐弱碱低钠盐
     amount: 1.0
     unit: g
-  - time: 20261129221000
+  - time: 20261209194000
     name: 帝麦核桃油
     amount: 0.5
     unit: g
 
-  - time: 20261208222900
+  - time: 20261209200400
     name: 河套草原纯奶粉
     amount: 20.0
     unit: g
-  - time: 20261208222900
+  - time: 20261209200400
     name: 法芙娜可可粉
     amount: 2.0
     unit: g
 fplan:
-  - time: 20261208222000
+  - time: 20261209185100
     name: 猕猴桃
-    amount: 99.5
+    amount: 110
     unit: g
     log: 金艳
 
-  - time: 20261208201000
+  - time: 20261209185700
     name: 小象高纤快熟燕麦片
-    amount: 40
+    amount: 35
     unit: g
-  - time: 20261208201000
-    name: 广龙日溢海鸭咸蛋
-    amount: 60
+  - time: 20261209185700
+    name: 津渔睿麻酱鸡蛋
+    amount: 50
     unit: g
-  - time: 20261208201000
-    name: 油菜
-    amount: 150
+  - time: 20261209185700
+    name: 苋菜
+    amount: 140
     unit: g
-  - time: 20261208201000
+  - time: 20261209185700
     name: 蓬盐弱碱低钠盐
     amount: 1.0
     unit: g
-  - time: 20261208201000
-    name: 欧丽薇兰橄榄油
+  - time: 20261209185700
+    name: 帝麦核桃油
     amount: 0.5
     unit: g
 
-  - time: 20261208190700
+  - time: 20261209021600
     name: 河套草原纯奶粉
     amount: 20.0
     unit: g
-  - time: 20261208190700
+  - time: 20261209021600
     name: 法芙娜可可粉
     amount: 2.0
     unit: g
 water:
-  - time: 20261208122600
+  - time: 20261209121800
     name: 开水
     amount: 200
     unit: ml
-  - time: 20261208143100
+  - time: 20261209134900
     name: 开水
     amount: 250
     unit: ml
-  - time: 20261208161900
-    name: 汤水
-    amount: 500
-    unit: ml
-  - time: 20261208155600
+  - time: 20261209143500
     name: 咖啡
-    amount: 128.0
+    amount: 136.5
     unit: ml
-  - time: 20261208161900
+  - time: 20261209151400
     name: 开水
     amount: 250
     unit: ml
-  - time: 20261208172900
+  - time: 20261209161700
     name: 开水
     amount: 250
     unit: ml
-  - time: 20261208192700
+  - time: 20261209173700
     name: 开水
     amount: 250
     unit: ml
-  - time: 20261208222900
+  - time: 20261209200400
     name: 可可奶
     amount: 80.0
     unit: ml
-  - time: 20261208232800
+  - time: 20261209210900
     name: 开水
     amount: 100
     unit: ml
 wplan:
-  - time: 20261208210500
+  - time: 20261209171900
     name: 开水
-    amount: 100
+    amount: 250
     unit: ml
-  - time: 20261208190700
+  - time: 20261209021600
     name: 可可奶
     amount: 80.0
     unit: ml
-  - time: 20261208203600
+  - time: 20261209195000
     name: 开水
-    amount: 120
+    amount: 70
     unit: ml
 med:
-  - time: 20261208155600
+  - time: 20261209140700
     name: 楚牛牛磺酸
     amount: 0.5
     unit: g
-  - time: 20261208161900
+  - time: 20261209151400
     name: selenium
     amount: 200
     unit: μg
-  - time: 20261208161900
+  - time: 20261209151400
     name: mature multi
     amount: 1
     unit: 片
+  - time: 20261209151400
+    name: 维生素D3
+    amount: 50
+    unit: μg
 log: |
 comment: |
