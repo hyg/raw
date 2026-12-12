@@ -11,28 +11,24 @@ food:
     unit: 个
   - time: 20261212153000
     name: 蒸肉饼2612a
-    amount: 90
+    amount: 90.0
     unit: g
   - time: 20261212153000
     name: 鸡蛋
-    amount: 50
+    amount: 46.0
     unit: g
   - time: 20261212153000
     name: 秋葵
-    amount: 130
+    amount: 110.0
     unit: g
   - time: 20261212153000
     name: 南瓜
-    amount: 90
+    amount: 880
     unit: g
     log: 白浪源1号
   - time: 20261212153000
     name: 山楂
-    amount: 40.0
-    unit: g
-  - time: 20261212153000
-    name: 干枣
-    amount: 10
+    amount: 37.5
     unit: g
   - time: 20261212153000
     name: 蓬盐弱碱低钠盐
@@ -165,10 +161,11 @@ fplan:
     amount: 2.0
     unit: g
 water:
-  - time: 20261212134800
+  - time: 20261212155300
     name: 开水
     amount: 200
     unit: ml
+
   - time: 20261212150200
     name: 开水
     amount: 250

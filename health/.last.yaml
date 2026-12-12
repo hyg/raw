@@ -1,14 +1,14 @@
 date: 20261212
 sleep: 
-  time: 20261212071000
-  weight: 55.7
+  time: 20261212063000
+  weight: 56.1
 wake:
-  time: 20261212134000
-  weight: 55.4
-  SpO2: 94
-  PRbpm: 62
+  time: 20261212154500
+  weight: 55.1
+  SpO2: 96
+  PRbpm: 66
   log: |
-   睡前小便0次，补水0次，睡觉中间起来小便0次。
+   睡前小便0次，补水0次，睡觉中间起来小便2次。
 exercise: 
 - time: 20261212142600
   item:
