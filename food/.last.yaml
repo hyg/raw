@@ -11,7 +11,16 @@ food:
     unit: 个
   - time: 20261214174800
     name: 蒸肉饼2612a
-    amount: 80.00
+    amount: 0.00
+    unit: g
+
+  - time: 20261214174800
+    name: 虾有虾途刀鱼花卷
+    amount: 50.00
+    unit: g
+  - time: 20261214174800
+    name: 虾有虾途手剥虾仁
+    amount: 20.00
     unit: g
   - time: 20261214174800
     name: 鸡蛋
