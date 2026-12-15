@@ -1,0 +1,37 @@
+name: 去皮带骨鸭腿
+amount: 100
+unit: g
+element:
+  热量:
+    amount: 178
+    unit: kcal
+    nrv: 8.68
+  蛋白质:
+    amount: 29.1
+    unit: g
+    nrv: 32.45
+  脂肪:
+    amount: 6
+    unit: g
+    nrv: 10.54
+  VB3(烟酸):
+    amount: 5.33
+    unit: mg
+    nrv: 35.53
+  VC(抗坏血酸):
+    amount: 2.3
+    unit: mg
+    nrv: 2.3
+  钙:
+    amount: 10
+    unit: mg
+    nrv: 1.25
+  铁:
+    amount: 2.3
+    unit: mg
+    nrv: 19.17
+  钠:
+    amount: 108
+    unit: mg
+    nrv: 7.2
+comment: 鸭腿（鸭，小鸭子，家养，White Pekin，只有肉，带骨，无皮烹饪的，炖的）
