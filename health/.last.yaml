@@ -1,16 +1,16 @@
-date: 20261216
+date: 20261217
 sleep: 
-  time: 20261216064800
-  weight: 56.7
+  time: 20261217062800
+  weight: 56.8
 wake:
-  time: 20261216135900
-  weight: 56.1
-  SpO2: 95
-  PRbpm: 65
+  time: 20261217152300
+  weight: 56.0
+  SpO2: 96
+  PRbpm: 66
   log: |
-   睡前小便0次，补水0次，睡觉中间起来小便1次。
+   睡前小便0次，补水0次，睡觉中间起来小便0次。
 exercise: 
-- time: 20261216145500
+- time: 20261217162000
   item:
   - type: 大拉伸(Greatest Stretch)
     amount: 1
@@ -28,18 +28,18 @@ exercise:
     amount: 5
     unit: set
   SpO2: 96
-  PRbpm: 97
-  endheartrate: 125
+  PRbpm: 92
+  endheartrate: 110
   log: |
-    室内运动后把脉: 寸脉关脉中偏浅、尺脉深度中；侧向居中；三处清晰有力。
-- time: 20261216164000
+    室内运动后把脉:  寸脉深度浅、关脉中偏浅、尺脉深；侧向居中；寸脉关脉清晰有力、尺脉微弱。
+- time: 20261217164000
   item:
   - type: walk
     amount: 28
     unit: minute
   SpO2: 94
   PRbpm: 132
-- time: 20261216164700
+- time: 20261217164700
   item:
   - type: 臀腰激活L2
     amount: 14
@@ -47,7 +47,7 @@ exercise:
   SpO2: 97
   PRbpm: 85
 stool:
-- time: 20261216170800
+- time: 20261217182000
   amount:   2   #	1:多; 2:适中;	3:少
   type:     2   #	0:水样; 1:软;	2:适中;	3:硬;
   diffcult: 1   #	1:不困难;	2:困难

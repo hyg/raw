@@ -1,0 +1,17 @@
+name: 腌鸭腿2612a
+amount: 403.5
+unit: g
+food:
+  - name: 去皮带骨鸭腿
+    amount: 372.5
+    unit: g
+  - name: 东古叉烧酱
+    amount: 31.0
+    unit: g
+log:
+  - 鸭腿沿关节切成两截、混合叉烧酱揉匀。
+  - 不预热、上层、上下火、180°C+15分钟
+  - 翻面、190°C+5分钟。
+  - 第一块生重65克；
+comment:
+  
