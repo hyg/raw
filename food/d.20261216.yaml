@@ -217,7 +217,7 @@ med:
     unit: 片
   - time: 20261216184300
     name: 维生素D3
-    amount: 0
+    amount: 50
     unit: μg
     log: 每周五天吃1片50μg,两天不吃。
 log: |
