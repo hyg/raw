@@ -1,0 +1,28 @@
+name: 青藏部落黑青稞麦片
+amount: 100
+unit: g
+element:
+  热量:
+    amount: 1429
+    unit: kj
+    nrv: 17
+  蛋白质:
+    amount: 9.8
+    unit: g
+    nrv: 16
+  脂肪:
+    amount: 1
+    unit: g
+    nrv: 2
+  碳水化合物:
+    amount: 66.1
+    unit: g
+    nrv: 22
+  膳食纤维:
+    amount: 12.7
+    unit: g
+    nrv: 51
+  钠:
+    amount: 0
+    unit: mg
+    nrv: 0
