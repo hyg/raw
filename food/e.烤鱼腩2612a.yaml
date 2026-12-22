@@ -1,0 +1,13 @@
+name: 烤鱼腩2612a
+amount: 379.0
+unit: g
+food:
+  - name: 三文鱼
+    amount: 466.0
+    unit: g
+log: |  
+    - 实际用三文鱼腩，鱼皮向上摊开
+    - 烤架中层不预热180度+15分钟
+    - 翻面，200度+7分钟
+comment: |+
+  
