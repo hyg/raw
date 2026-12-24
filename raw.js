@@ -178,6 +178,7 @@ day mode: "node raw 20230410"
 diff day mode:  "node raw -1"
 period mode: "node raw 20230101 20230331"
 today mode: "node raw"
+over mode: "node raw over"
 plan mode: "node raw plan 15"`;
 // read the args
 var args = process.argv.splice(2);
@@ -266,6 +267,12 @@ function loadmap() {
   // food -> element
   // food -> food
   try {
+
+    if (fs.existsSync("../../sync/raw/food.last.yaml")) {
+      f = yaml.load(fs.readFileSync("../../sync/raw/food.last.yaml", "utf8"));
+      fmap[f.date] = f;
+    }
+
     if (fs.existsSync("food/.last.yaml")) {
       f = yaml.load(fs.readFileSync("food/.last.yaml", "utf8"));
       fmap[f.date] = f;
@@ -284,10 +291,15 @@ function loadmap() {
       }
     });
 
+    if (fs.existsSync("../../sync/raw/health.last.yaml")) {
+      f = yaml.load(fs.readFileSync("../../sync/raw/health.last.yaml", "utf8"));
+      hmap[f.date] = f;
+    }
     if (fs.existsSync("health/.last.yaml")) {
       f = yaml.load(fs.readFileSync("health/.last.yaml", "utf8"));
       hmap[f.date] = f;
     }
+
     fs.readdirSync("health").forEach((file) => {
       if (file.substr(0, 2) == "d.") {
         if ((file >= startfilename) && (file <= endfilename)) {

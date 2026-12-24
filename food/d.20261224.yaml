@@ -1,45 +1,42 @@
 date: 20261224
 food:
-  - time: 202612241195200
+  - time: 202612241202700
     name: 番石榴
-    amount: 250
+    amount: 266.0
     unit: g
-
-  - time: 20261224223600
+  - time: 20261224223300
     name: 龙都集市雪疆月牙面
     amount: 80.0
     unit: g
-  - time: 20261224223600
+  - time: 20261224223300
     name: 羊手把肉2612a
-    amount: 60
+    amount: 108.0
     unit: g  
-  - time: 20261224223600
+  - time: 20261224223300
     name: 西兰苔
-    amount: 150
+    amount: 146
     unit: g
-  - time: 20261224223600
+  - time: 20261224223300
     name: 蓬盐弱碱低钠盐
     amount: 1.5
     unit: g
-
-  - time: 20261224203000
+  - time: 20261224205600
     name: 麦胚芽
     amount: 15.0
     unit: g
-  - time: 20261224203000
+  - time: 20261224205600
     name: 亚麻籽粉
     amount: 10.0
     unit: g
-  - time: 20261224203000
+  - time: 20261224205600
     name: 新边界云桑2号桑葚干
     amount: 15.0
     unit: g
-
-  - time: 20261224210800
+  - time: 20261224210500
     name: 河套草原纯奶粉
     amount: 20.0
     unit: g
-  - time: 20261224210800
+  - time: 20261224210500
     name: TOMFEE埃塞俄比亚圣塔维尼咖啡豆
     amount: 10.0
     unit: g
@@ -51,7 +48,7 @@ food:
       - day2:
         - 2.0g咖啡粉+32.0g热水焖蒸
         - +昨天咖啡渣+热水，共170.0g
-
+f:
   - time: 20261224025200
     name: 番茄酱
     amount: 25
@@ -143,35 +140,35 @@ fplan:
     amount: 2.0
     unit: g
 water:
-  - time: 20261224172700
+  - time: 20261224181800
     name: 开水
     amount: 200
     unit: ml
-  - time: 20261224190800
+  - time: 20261224192700
     name: 开水
     amount: 250
     unit: ml
-  - time: 20261224223600
+  - time: 20261224223300
     name: 汤水
     amount: 500
     unit: ml
-  - time: 20261224210800
+  - time: 20261224210500
     name: 咖啡
-    amount: 100.5
+    amount: 136.0
     unit: ml
-  - time: 20261224223600
+  - time: 20261224223300
     name: 开水
     amount: 250
     unit: ml
-  - time: 20261224233200
+  - time: 20261224231900
     name: 开水
     amount: 250
     unit: ml
+w:
   - time: 20261224011600
     name: 开水
     amount: 250
     unit: ml
-
   - time: 20261224034700
     name: 可可奶
     amount: 80.5
@@ -181,7 +178,7 @@ water:
     amount: 50
     unit: ml
 wplan:
-  - time: 20261224223600
+  - time: 20261224223300
     name: 开水
     amount: 250
     unit: ml
@@ -194,19 +191,19 @@ wplan:
     amount: 70
     unit: ml
 med:
-  - time: 20261224210800
+  - time: 20261224210500
     name: 楚牛牛磺酸
     amount: 0.5
     unit: g
-  - time: 20261224223600
+  - time: 20261224223300
     name: selenium
     amount: 200
     unit: μg
-  - time: 20261224223600
+  - time: 20261224223300
     name: mature multi
     amount: 1
     unit: 片
-  - time: 20261224223600
+  - time: 20261224223300
     name: 维生素D3
     amount: 50
     unit: μg
