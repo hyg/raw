@@ -164,11 +164,11 @@ water:
     name: 开水
     amount: 250
     unit: ml
-w:
-  - time: 20261224011600
+  - time: 20261225015600
     name: 开水
-    amount: 250
+    amount: 70
     unit: ml
+w:
   - time: 20261224034700
     name: 可可奶
     amount: 80.5
